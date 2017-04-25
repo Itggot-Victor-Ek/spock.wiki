@@ -18,6 +18,10 @@ Främst är det tänk att den ska fungera till Datorn, sedan mobil och sist plat
 #Lektion 1
 Började och så gjorde inget förra.
 Jag kom på en ide och lite hur den ska se ut
+nästa gång ska jag fortsätta på skisser och utveckla ideer
 
 Lektion 2
 Förra lektionen så kom jag på min ide och några skisser. Det svåra var att komma på iden.
+Denna lektion har jag skissat alla vyer, kommit på ett namn, bestämt färger ( https://material.io/color/#!/?view.left=0&view.right=0&primary.color=00e575&secondary.color=1565C0 ) och lag in map osv på github. Jag har inte haft några problem, förutom kanske skissandet som var lite svårt att komma på ett generellt "tema".
+
+Nästa gång så kommer jag nog bara skriva kod om inte något annat dyker upp. Koden ska främst vara till desktop då det är den jag tänkt man ska använda mest. 
