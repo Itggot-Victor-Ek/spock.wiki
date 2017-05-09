@@ -30,3 +30,8 @@ Nästa gång så kommer jag nog bara skriva kod om inte något annat dyker upp. 
 Förra lektionen skissade jag vyer och denna så har jag jobbat på min logga och börjat på html koden, jag scrappade att göra den desktop first och gick för mobile first. Så därför var det mobile versionen jag började med. problem denna lektionen var att skapa loggan och (för någon anledning) att få min "Aside" att försvinna när det var mobile och platta versionen. 
 
 Nästa gång kommer jag att göra klart loggan och förhoppningsvis vara minst 40% klar på mobil versionen.
+
+### Lektion 4
+Förra lektionen började jag på min logga och lite på html koden. Denna lektion gjorde jag klar loggan men snabbt stötte jag på ett problem med att jag inte kunde göra den rund utan att det blev en vit kant ( när jag gjorde den till en cirkel och satte en skugga på den). Men jag löste det efter ett tag. Sedan så hann jag inte göra jättemycket mer dessvärre. Men förhoppningsvis är resten på mobilversionen inte så svårt.
+
+Så nästa gång kommer jag förhoppningsvis komma längre på mobilversionen. (stor risk till sidetrack gissar jag dock)
