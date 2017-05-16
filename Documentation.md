@@ -35,3 +35,6 @@ Nästa gång kommer jag att göra klart loggan och förhoppningsvis vara minst 4
 Förra lektionen började jag på min logga och lite på html koden. Denna lektion gjorde jag klar loggan men snabbt stötte jag på ett problem med att jag inte kunde göra den rund utan att det blev en vit kant ( när jag gjorde den till en cirkel och satte en skugga på den). Men jag löste det efter ett tag. Sedan så hann jag inte göra jättemycket mer dessvärre. Men förhoppningsvis är resten på mobilversionen inte så svårt.
 
 Så nästa gång kommer jag förhoppningsvis komma längre på mobilversionen. (stor risk till sidetrack gissar jag dock)
+
+### Lektion 5
+Jag har mellan denna och förra implementerat en graf som visar hur värdet på ett föremål ändras. Dessutom startat på den sista (om jag inte kommer på något annat) biten på min mobil sida. problem jag hade var concentration. nästa gång ska jag förhoppningsvis bli klar med mobilversionen. 
