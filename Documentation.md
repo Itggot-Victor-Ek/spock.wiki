@@ -14,7 +14,7 @@ Främst är det tänk att den ska fungera till mobilen, sedan platta och sist de
 ***
 
 ### Skisser
-Ligger i min misc mapp
+Ligger i min misc mapp, värt att notera är att jag har två exempel på mobil versasionen och valde med att gå efter exempel 2
 ***
 
 ### Vad gjorde jag?
